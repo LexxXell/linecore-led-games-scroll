@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#102130"/>
+  <text x="76" y="115" fill="#ffffff" font-size="66" font-family="sans-serif">LineCore LED Games</text>
+  <text x="80" y="176" fill="#b9dae5" font-size="32" font-family="sans-serif">One-dimensional games on a classic ESP32</text>
+  <rect x="80" y="260" width="281" height="102" rx="14" fill="#28495b"/>
+  <rect x="459" y="260" width="281" height="102" rx="14" fill="#28495b"/>
+  <rect x="838" y="260" width="281" height="102" rx="14" fill="#28495b"/>
+  <line x1="361" y1="311" x2="459" y2="311" stroke="#78e0d0" stroke-width="5"/>
+  <line x1="740" y1="311" x2="838" y2="311" stroke="#78e0d0" stroke-width="5"/>
+  <text x="117" y="321" fill="#ffffff" font-size="34" font-family="sans-serif">Gamepad input</text>
+  <text x="500" y="321" fill="#ffffff" font-size="34" font-family="sans-serif">120 Hz engine</text>
+  <text x="869" y="321" fill="#ffffff" font-size="34" font-family="sans-serif">Strip and audio</text>
+  <rect x="80" y="460" width="1039" height="59" rx="13" fill="#203647"/>
+  <rect x="99" y="474" width="108" height="31" rx="5" fill="#58d58d"/>
+  <rect x="216" y="474" width="64" height="31" rx="5" fill="#57d4da"/>
+  <rect x="597" y="474" width="25" height="31" rx="5" fill="#ffffff"/>
+  <rect x="929" y="474" width="64" height="31" rx="5" fill="#57d4da"/>
+  <rect x="1002" y="474" width="96" height="31" rx="5" fill="#58d58d"/>
+</svg>

@@ -1,0 +1,207 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6276
+load:0x40078000,len:15736
+load:0x40080400,len:4
+load:0x40080404,len:3860
+entry 0x4008063c
+I (29) boot: ESP-IDF v5.4.2 2nd stage bootloader
+I (29) boot: compile time Dec 12 2026 08:20:27
+I (30) boot: Multicore bootloader
+I (31) boot: chip revision: v3.1
+I (34) boot.esp32: SPI Speed      : 40MHz
+I (37) boot.esp32: SPI Mode       : DIO
+I (41) boot.esp32: SPI Flash Size : 4MB
+I (44) boot: Enabling RNG early entropy source...
+I (49) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (71) boot:  2 factory          factory app      00 00 00010000 00177000
+I (77) boot: End of partition table
+I (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=204b4h (132276) map
+I (133) esp_image: segment 1: paddr=000304dc vaddr=3ff80000 size=0001ch (    28) load
+I (134) esp_image: segment 2: paddr=00030500 vaddr=3ffbdb60 size=0492ch ( 18732) load
+I (144) esp_image: segment 3: paddr=00034e34 vaddr=40080000 size=0b1e4h ( 45540) load
+I (162) esp_image: segment 4: paddr=00040020 vaddr=400d0020 size=74754h (477012) map
+I (326) esp_image: segment 5: paddr=000b477c vaddr=4008b1e4 size=0f110h ( 61712) load
+I (362) boot: Loaded app from partition at offset 0x10000
+I (363) boot: Disabling RNG early entropy source...
+I (373) cpu_start: Multicore app
+I (382) cpu_start: Pro cpu start user code
+I (382) cpu_start: cpu freq: 160000000 Hz
+I (382) app_init: Application information:
+I (382) app_init: Project name:     linecore_console
+I (387) app_init: App version:      1
+I (390) app_init: Compile time:     Dec 12 2026 08:20:29
+I (395) app_init: ELF file SHA256:  80d2ca4be...
+I (399) app_init: ESP-IDF:          v5.4.2
+I (403) efuse_init: Min chip rev:     v0.0
+I (407) efuse_init: Max chip rev:     v3.99 
+I (411) efuse_init: Chip rev:         v3.1
+I (415) heap_init: Initializing. RAM available for dynamic allocation:
+I (421) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM
+I (426) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM
+I (431) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM
+I (437) heap_init: At 3FFDBC30 len 000043D0 (16 KiB): DRAM
+I (442) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+I (447) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+I (453) heap_init: At 4009A2F4 len 00005D0C (23 KiB): IRAM
+I (460) spi_flash: detected chip: generic
+I (462) spi_flash: flash io: dio
+I (466) coexist: coex firmware version: 7b9a184
+I (470) main_task: Started on CPU0
+I (473) main_task: Calling app_main()
+I (503) linecore: LED output disabled
+Bluepad32 (C) 2016-2025 Ricardo Quesada and contributors.
+Version: v4.2.0
+BTstack: Copyright (C) 2017 BlueKitchen GmbH.
+Version: v1.6.2
+Platform: LineCore
+Max connected gamepads: 2
+BR/EDR support: enabled
+BLE support: enabled
+Device ID SDP service record size: 64
+Gap security level: 2
+Periodic Inquiry: max=5, min=4, len=3
+I (526) BTDM_INIT: BT controller compile version [b992c7d]
+I (532) BTDM_INIT: Bluetooth MAC: [Bluetooth address redacted]
+I (538) phy_init: phy_version 4860,6b7a6e5,Feb  6 2025,14:47:07
+Bluetooth Allowlist: Disabled
+BTstack up and running at [Bluetooth address redacted]
+HCI not ready, cannot send packet, will again try later. Current state idx=1
+BR/EDR scan -> 1
+BLE scan -> 1
+I (5458) linecore: heap=93072 min=91576 largest=90112 game_stack=5448 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (5467) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (10458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (10466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (15458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (15466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (20458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (20466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (25458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (25466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (30458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (30466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (35458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (35466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (40458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (40466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (45458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (45466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (50458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (50466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (55458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (55466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (60458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (60466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (65458) linecore: heap=93072 min=91576 largest=90112 game_stack=3048 led_stack=2256 bt_stack=5464 tick_us=104 render_us=0 led_us=0 input_queue_us=0 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (65466) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+--> HCI_EVENT_CONNECTION_REQUEST: link_type = 1 <--
+Creating device: [Bluetooth address redacted] (idx=0)
+on_hci_connection_request from: address = [Bluetooth address redacted], cod=0x2508
+--> HCI_EVENT_ROLE_CHANGE
+--> HCI_EVENT_CONNECTION_COMPLETE
+SM_EVENT_IDENTITY_RESOLVING_STARTED
+Identity resolving failed for [Bluetooth address redacted]
+
+--> HCI_EVENT_LINK_KEY_REQUEST:
+--> L2CAP_EVENT_INCOMING_CONNECTION
+L2CAP_EVENT_INCOMING_CONNECTION (psm=0x0011, local_cid=0x0041, remote_cid=0x0050, handle=0x0080, channel=0x0041, addr=[Bluetooth address redacted]
+L2CAP_EVENT_CHANNEL_OPENED (channel=0x0041)
+PSM: 0x0011, local CID=0x0041, remote CID=0x0050, handle=0x0080, incoming=1, local MTU=1691, remote MTU=800, addr=[Bluetooth address redacted]
+HID Control opened, cid 0x41
+uni_bt_process_fsm, bd addr:[Bluetooth address redacted],  state: 10, incoming:1
+--> L2CAP_EVENT_INCOMING_CONNECTION
+L2CAP_EVENT_INCOMING_CONNECTION (psm=0x0013, local_cid=0x0042, remote_cid=0x0051, handle=0x0080, channel=0x0042, addr=[Bluetooth address redacted]
+L2CAP_EVENT_CHANNEL_OPENED (channel=0x0042)
+PSM: 0x0013, local CID=0x0042, remote CID=0x0051, handle=0x0080, incoming=1, local MTU=1691, remote MTU=800, addr=[Bluetooth address redacted]
+HID Interrupt opened, cid 0x42
+Device [Bluetooth address redacted] is connected
+uni_bt_process_fsm, bd addr:[Bluetooth address redacted],  state: 12, incoming:1
+uni_bt_process_fsm: requesting name
+--> HCI_EVENT_REMOTE_NAME_REQUEST_COMPLETE
+Name: 'Wireless Controller'
+uni_bt_process_fsm, bd addr:[Bluetooth address redacted],  state: 4, incoming:1
+uni_bt_process_fsm: gamepad is 'Wireless Controller', starting SDP query
+-----------> sdp_query_start()
+Starting SDP VID/PID query for [Bluetooth address redacted]
+Vendor ID: 0x054c - Product ID: 0x09cc
+Device detected as DualShock 4: 0x22
+uni_bt_process_fsm, bd addr:[Bluetooth address redacted],  state: 6, incoming:1
+uni_bt_process_fsm: querying HID descriptor
+Device [Bluetooth address redacted] does not need a HID descriptor, skipping query.
+<----------- sdp_query_end()
+uni_bt_process_fsm, bd addr:[Bluetooth address redacted],  state: 8, incoming:1
+DS4: ds4_send_enable_lightbar_report()
+Device setup ([Bluetooth address redacted]) is complete
+I (69059) linecore_pads: Player 1 connected, rumble=1
+DS4: Failed to create virtual device
+DS4: Calibration report received
+DS4: ds4_request_firmware_version_report()
+DS4: fw version: 0x7009, hw version: 0x6404
+DS4: Firmware build date: Jul 11 2016, 12:33:38
+I (70458) linecore: heap=84168 min=84168 largest=81920 game_stack=3048 led_stack=2256 bt_stack=4920 tick_us=120 render_us=0 led_us=0 input_queue_us=8362 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (70467) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+W (73357) linecore_speaker: Stream setup failed (31)
+I (75458) linecore: heap=84748 min=84080 largest=81920 game_stack=3048 led_stack=2256 bt_stack=4856 tick_us=120 render_us=0 led_us=0 input_queue_us=14560 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (75467) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+I (80458) linecore: heap=84168 min=84080 largest=81920 game_stack=3048 led_stack=2256 bt_stack=4856 tick_us=982 render_us=0 led_us=0 input_queue_us=19373 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (80467) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+--> HCI_EVENT_CONNECTION_COMPLETE
+on_hci_connection_complete failed (0x04) for [Bluetooth address redacted]
+I (85458) linecore: heap=84168 min=83956 largest=81920 game_stack=3048 led_stack=2256 bt_stack=4856 tick_us=982 render_us=0 led_us=0 input_queue_us=19373 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (85467) linecore_pcm: pcm_block_max_us=0 underruns=0 effect_overflow=0 audio_stack=3480
+--> HCI_EVENT_CONNECTION_COMPLETE
+on_hci_connection_complete: failed to get device for [Bluetooth address redacted]
+SM_EVENT_IDENTITY_RESOLVING_STARTED
+Identity resolving failed for [Bluetooth address redacted]
+
+--> HCI_EVENT_LINK_KEY_REQUEST:
+--> HCI_EVENT_AUTHENTICATION_COMPLETE_EVENT: status=0, handle=0x0082
+I (87539) linecore_speaker: SBC stream started at 48000 Hz
+I (90458) linecore: heap=83744 min=83656 largest=81920 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23060 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (90467) linecore_pcm: pcm_block_max_us=1468 underruns=0 effect_overflow=0 audio_stack=3128
+I (92546) linecore_speaker: RTP packets=525 errors=0 non_silent_blocks=441
+I (95458) linecore: heap=83744 min=83656 largest=81920 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23060 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (95467) linecore_pcm: pcm_block_max_us=1468 underruns=3 effect_overflow=0 audio_stack=3128
+I (97553) linecore_speaker: RTP packets=1040 errors=0 non_silent_blocks=441
+I (100458) linecore: heap=83744 min=83656 largest=81920 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23060 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (100467) linecore_pcm: pcm_block_max_us=1468 underruns=3 effect_overflow=0 audio_stack=3128
+I (102555) linecore_speaker: RTP packets=1555 errors=0 non_silent_blocks=441
+I (105458) linecore: heap=83744 min=83656 largest=81920 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23060 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (105467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+--> HCI_EVENT_DISCONNECTION_COMPLETE
+I (110458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23060 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (110467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (115458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (115467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (120458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (120467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (125458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (125467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (130458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (130467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (135458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (135467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (140458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (140467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (145458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (145467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (150458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (150467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (155458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (155467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (160458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (160467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (165458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (165467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (170458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (170467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128
+I (175458) linecore: heap=88804 min=83656 largest=86016 game_stack=3048 led_stack=2256 bt_stack=4808 tick_us=982 render_us=0 led_us=0 input_queue_us=23135 input_overflow=0 led_errors=0 skipped_ticks=0 discarded_us=0
+I (175467) linecore_pcm: pcm_block_max_us=1468 underruns=5 effect_overflow=0 audio_stack=3128

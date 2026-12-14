@@ -1,0 +1,49 @@
+{
+  "$schema": "https://patternity.github.io/engiscrolls/schemas/requirements/1.0.0/schema.json",
+  "schemaVersion": "1.0.0",
+  "operatingSystems": [
+    "Linux"
+  ],
+  "architectures": [
+    "x86_64"
+  ],
+  "agentCapabilities": [
+    "Read and edit local source",
+    "Run local builds and tests",
+    "Use an identified serial device only when authorized"
+  ],
+  "tools": [
+    {
+      "name": "CMake",
+      "version": "3.16 or later; CMake 3.x for the pinned ESP-IDF build",
+      "necessity": "required"
+    },
+    {
+      "name": "C++ compiler",
+      "version": "C++17",
+      "necessity": "required"
+    },
+    {
+      "name": "Git, Python 3, Ninja, ESP-IDF",
+      "version": "ESP-IDF 5.4.2 with its pinned Xtensa toolchain",
+      "necessity": "conditional",
+      "condition": "ESP32 build"
+    },
+    {
+      "name": "X11 development libraries and aplay",
+      "necessity": "optional"
+    },
+    {
+      "name": "Classic ESP32, compatible RGB strip and Bluetooth gamepad",
+      "necessity": "conditional",
+      "condition": "Physical bench test; a Classic Bluetooth SBC sink is optional"
+    }
+  ],
+  "network": "optional",
+  "networkNotes": "GitHub and Espressif registry for pinned firmware dependencies; ESP-IDF installs its toolchain and Python dependencies. Native tests can run offline after obtaining build tools.",
+  "inputs": [
+    "Game objective and acceptance criteria",
+    "Verified strip protocol, count, voltage, color order and current limits for physical testing",
+    "Confirmed serial device and optional A2DP sink address"
+  ]
+}

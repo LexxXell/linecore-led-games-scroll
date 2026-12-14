@@ -1,0 +1,49 @@
+{
+  "$schema": "https://patternity.github.io/engiscrolls/schemas/manifest/2.0.0/schema.json",
+  "schemaVersion": "2.0.0",
+  "id": "linecore-led-games-scroll",
+  "version": "1.0.0",
+  "title": "LineCore LED Games",
+  "description": "Develop and reproduce one-dimensional games with the LineCore engine, ESP32 LED output, Bluetooth input and optional audio.",
+  "authors": [
+    "LexxXell"
+  ],
+  "license": "MIT",
+  "type": "Implementation",
+  "categories": [
+    "Game Development",
+    "Embedded Systems"
+  ],
+  "tags": [
+    "esp32",
+    "led-strip",
+    "cpp",
+    "game-engine",
+    "bluetooth"
+  ],
+  "difficulty": "Intermediate",
+  "compatibility": [
+    "Agent Skills format",
+    "C++17 native simulator",
+    "ESP-IDF classic ESP32 firmware"
+  ],
+  "maturity": "Experimental",
+  "entrypoints": {
+    "skill": "SKILL.md",
+    "scroll": "SCROLL.md",
+    "agents": "AGENTS.md",
+    "readme": "README.md"
+  },
+  "requirements": "requirements.json",
+  "cover": "assets/cover.svg",
+  "resources": [
+    "references/ENGINE.md",
+    "references/FIRMWARE.md",
+    "references/GAMES.md",
+    "references/VALIDATION.md",
+    "evidence/controller.txt",
+    "evidence/a2dp.txt",
+    "evidence/native.txt"
+  ],
+  "inputs": "inputs.schema.json"
+}

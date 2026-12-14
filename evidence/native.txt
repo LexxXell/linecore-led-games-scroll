@@ -1,0 +1,36 @@
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+cmake version 3.31.10
+Test project: external native build
+    Start 1: linecore_tests
+1/4 Test #1: linecore_tests ...................   Passed    0.03 sec
+    Start 2: linecore_pong_match
+2/4 Test #2: linecore_pong_match ..............   Passed    0.01 sec
+    Start 3: linecore_gravity_portal_demo
+3/4 Test #3: linecore_gravity_portal_demo .....   Passed    0.01 sec
+    Start 4: linecore_sim_headless
+4/4 Test #4: linecore_sim_headless ............   Passed    0.03 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.07 sec
+PASS: 1199 checks across 19 test groups; Engine sizeof=46680 bytes; Synth sizeof=5048 bytes
+Game 1, frame checksum e49a2835
+Game 2, frame checksum 3b89ec78
+Game 3, frame checksum 82498938
+Game 4, frame checksum c9a1063d
+Game 5, frame checksum d2394051
+
+ASan and UBSan (ASAN_OPTIONS=detect_leaks=0)
+Test project: external sanitizer build
+    Start 1: linecore_tests
+1/4 Test #1: linecore_tests ...................   Passed    0.16 sec
+    Start 2: linecore_pong_match
+2/4 Test #2: linecore_pong_match ..............   Passed    0.05 sec
+    Start 3: linecore_gravity_portal_demo
+3/4 Test #3: linecore_gravity_portal_demo .....   Passed    0.03 sec
+    Start 4: linecore_sim_headless
+4/4 Test #4: linecore_sim_headless ............   Passed    0.11 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.36 sec

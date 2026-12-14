@@ -1,0 +1,64 @@
+menu "LineCore confirmed strip configuration"
+    config LINECORE_LED
+        bool "Enable output to a confirmed RGB strip"
+        default n
+    if LINECORE_LED
+        config LINECORE_GPIO
+            int "Confirmed output GPIO (-1 leaves output disabled)"
+            range -1 33
+            default -1
+        config LINECORE_PIXELS
+            int "Confirmed LED count"
+            range 0 600
+            default 0
+        choice LINECORE_MODEL
+            prompt "Confirmed strip timing"
+            default LINECORE_MODEL_UNKNOWN
+            config LINECORE_MODEL_UNKNOWN
+                bool "Unconfirmed"
+            config LINECORE_MODEL_WS2812
+                bool "WS2812 RGB"
+            config LINECORE_MODEL_SK6812
+                bool "SK6812 RGB"
+        endchoice
+        choice LINECORE_ORDER
+            prompt "Confirmed color order"
+            default LINECORE_ORDER_UNKNOWN
+            config LINECORE_ORDER_UNKNOWN
+                bool "Unconfirmed"
+            config LINECORE_ORDER_RGB
+                bool "RGB"
+            config LINECORE_ORDER_GRB
+                bool "GRB"
+        endchoice
+        config LINECORE_SPI
+            bool "Use dedicated SPI2 with DMA (otherwise RMT without DMA)"
+            default n
+        config LINECORE_BUDGET_MA
+            int "Verified current budget in milliamps"
+            range 0 60000
+            default 0
+        config LINECORE_IDLE_MA
+            int "Estimated idle milliamps per LED, rounded up"
+            range 1 100
+            default 1
+        config LINECORE_CHANNEL_MA
+            int "Estimated milliamps per full channel, rounded up"
+            range 0 100
+            default 0
+    endif
+endmenu
+
+menu "LineCore Bluetooth audio"
+    config LINECORE_A2DP
+        bool "Enable experimental BTstack A2DP Source"
+        default n
+    config LINECORE_SPEAKER
+        string "Confirmed A2DP sink address (XX:XX:XX:XX:XX:XX)"
+        depends on LINECORE_A2DP
+        default ""
+    config LINECORE_AUDIO_PROBE
+        bool "Play quiet test tones after A2DP connects"
+        depends on LINECORE_A2DP
+        default n
+endmenu

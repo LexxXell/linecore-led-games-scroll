@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LineCore task inputs",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["objective", "verificationTarget"],
+  "properties": {
+    "objective": { "type": "string", "minLength": 1 },
+    "verificationTarget": {
+      "enum": ["native", "firmware-build", "physical-bench"]
+    },
+    "benchConfiguration": {
+      "type": "string",
+      "description": "Path to local operator-confirmed wiring and test settings. Keep hardware identifiers and local configuration outside the package."
+    }
+  },
+  "if": { "properties": { "verificationTarget": { "const": "physical-bench" } } },
+  "then": { "required": ["benchConfiguration"] }
+}
